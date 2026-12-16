@@ -18,7 +18,7 @@
 
 <script type="text/javascript">
 	// main 001
-	// 20261216_1440_dev
+	// dev test1
 </script>
 
 <form:form modelAttribute="searchVO" action="${listUrl }" method="get" onsubmit="return doSubmit()" cssClass="searchForm">
