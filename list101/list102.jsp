@@ -18,7 +18,7 @@
 
 <script type="text/javascript">
 	// main 001
-	// dev test1
+	// dev test2
 </script>
 	
 <form:form modelAttribute="searchVO" action="${listUrl }" method="get" onsubmit="return doSubmit()" cssClass="searchForm">
